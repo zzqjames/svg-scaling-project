@@ -1,0 +1,11 @@
+datasets
+lxml
+cairosvg
+tqdm
+sentencepiece
+tokenizers
+matplotlib
+pandas
+pyyaml
+numpy<2
+torch==2.2.2

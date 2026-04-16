@@ -1,0 +1,10 @@
+       646 data/raw/svg_emoji_simple_test.jsonl
+      4114 data/raw/svg_emoji_simple_train.jsonl
+       346 data/raw/svg_emoji_simple_val.jsonl
+      3000 data/raw/svg_fonts_simple_test.jsonl
+    320000 data/raw/svg_fonts_simple_train.jsonl
+      3000 data/raw/svg_fonts_simple_val.jsonl
+      2682 data/raw/svg_icons_simple_test.jsonl
+     80434 data/raw/svg_icons_simple_train.jsonl
+      6254 data/raw/svg_icons_simple_val.jsonl
+    420476 total

@@ -1,0 +1,10 @@
+      465 data/cleaned/svg_emoji_simple_test_cleaned.jsonl
+     3174 data/cleaned/svg_emoji_simple_train_cleaned.jsonl
+      253 data/cleaned/svg_emoji_simple_val_cleaned.jsonl
+     2997 data/cleaned/svg_fonts_simple_test_cleaned.jsonl
+   319712 data/cleaned/svg_fonts_simple_train_cleaned.jsonl
+     2994 data/cleaned/svg_fonts_simple_val_cleaned.jsonl
+     2551 data/cleaned/svg_icons_simple_test_cleaned.jsonl
+    75695 data/cleaned/svg_icons_simple_train_cleaned.jsonl
+     5863 data/cleaned/svg_icons_simple_val_cleaned.jsonl
+   413704 total

@@ -1,0 +1,26 @@
+[
+  {
+    "split": "train",
+    "num_files": 398581,
+    "total_tokens": 102569973,
+    "avg_seq_len": 257.33783848201494,
+    "min_seq_len": 59,
+    "max_seq_len": 1784
+  },
+  {
+    "split": "val",
+    "num_files": 9110,
+    "total_tokens": 3327929,
+    "avg_seq_len": 365.30504939626786,
+    "min_seq_len": 59,
+    "max_seq_len": 1550
+  },
+  {
+    "split": "test",
+    "num_files": 6013,
+    "total_tokens": 2028428,
+    "avg_seq_len": 337.34042907034757,
+    "min_seq_len": 62,
+    "max_seq_len": 1514
+  }
+]

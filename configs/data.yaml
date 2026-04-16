@@ -1,0 +1,5 @@
+# data pipeline configuration
+raw_data_dir: data/raw
+cleaned_data_dir: data/cleaned
+splits_dir: data/splits
+rendered_examples_dir: data/rendered_examples
