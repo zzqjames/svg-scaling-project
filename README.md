@@ -1,4 +1,3 @@
-````markdown
 # SVG Scaling Project
 
 This repository contains the code used for **Part 1 (Data Collection and Preprocessing)** and **Part 2 (Transformer Scaling Study)** of the CS-GY 6923 optional project on scaling laws for decoder-only Transformers trained on SVG data. It also includes the analysis artifacts used in the report for **Part 5 (Design Decisions and Analysis)**.
@@ -199,6 +198,3 @@ The report uses the following main result files:
 * `data/final/finalization_summary.json`
 * `data/rendered_examples`
 
-
-```
-```
